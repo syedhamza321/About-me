@@ -1,7 +1,6 @@
 # About-me
 Hi, I’m Syed Hamza Zain 👋. 
+"I'm a Front-end Developer actively seeking my next role. Most recently, I engineered a complete EMS (Employee Management System) Software for my company—handling payroll, attendance, and HR data for the entire team. I specialize in HTML, CSS3, JavaScript, React, SQL, WordPress Development, and back-end Supabase (Database), Vercel Deployment, and building tools that turn messy manual processes into clean, automated workflows. 
+Reach me at zsyed261@gmail.com. "Open to full-time opportunities".
 
-I have two years of full-cycle web engineering experience, including front-end interfaces, back-end logic, and database management. I build interactive web apps that solve real problems. Currently sharpening my frontend and database skills, with a focus on clean, minimalist design. I enjoy collaborating on open source—if you’ve got an interesting project.
-
-Most days, I’m deep in JavaScript, Testing React Frameworks, or scrolling through Shorts on YouTube. Reach me at zsyed261@gmail.com—let’s connect, brainstorm, or build something great.
-Curious, creative, and always learning. Let’s make it happen 🚀
+let’s connect, brainstorm, or build something great.
